@@ -1,0 +1,905 @@
+/* ====================================
+   🔥 GLOBAL & UTILITY STYLES
+   ==================================== */
+
+/* General Form Control Styling */
+.form-control-lg, .form-select-lg {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.form-control-lg:focus, .form-select-lg:focus, .search-input:focus {
+  border-color: #e9c80d;
+  box-shadow: 0 0 6px rgba(249, 253, 5, 0.952);
+}
+
+/* Home Section Spacing */
+#home {
+  margin-bottom: 80px;
+}
+
+/* ====================================
+   ⭐ NAVBAR & NAVIGATION
+   ==================================== */
+
+.navbar {
+  /* Glassmorphism effect */
+  backdrop-filter: blur(10px);
+  padding: 15px 20px; /* Enhanced default padding */
+  position: relative !important;
+  z-index: 9999 !important;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.nav-link {
+  margin-left: 20px;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #3B82F6;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  background: #f8f9fa;
+  border-top: 1px solid #ddd;
+  width: 100%;
+}
+
+.mobile-link {
+  display: block;
+  padding: 10px 5px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.mobile-link:hover {
+  color: #3B82F6;
+}
+
+/* Search Bar */
+.search-wrapper {
+  max-width: 450px;
+}
+
+.search-input {
+  border-radius: 25px;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  width: 100%; /* Ensure it uses full width of its wrapper */
+}
+
+/* ====================================
+   ✨ HERO SECTION
+   ==================================== */
+
+.hero-section {
+  padding: 100px 0;
+  /* Smoother, more vibrant gradient */
+  background: linear-gradient(135deg, #6ea6c7, #ffffff);
+  min-height: 75vh;
+  display: flex; /* Helps align content */
+  align-items: center;
+}
+
+.hero-img {
+  max-width: 90%;
+  animation: float 4s ease-in-out infinite;
+  user-select: none; /* Prevents image drag */
+}
+
+.hero-btn {
+  font-weight: 600;
+  border-radius: 10px;
+  /* Stronger initial shadow with blue hue */
+  box-shadow: 0 4px 15px rgba(0, 151, 238, 0.925);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-3px);
+  /* Deeper shadow on hover */
+  box-shadow: 0 8px 25px rgba(12, 30, 129, 0.925);
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-18px); } /* Slightly larger float */
+  100% { transform: translateY(0px); }
+}
+
+/* ====================================
+   🛒 PRODUCT CARD
+   ==================================== */
+
+/* Standard Card (for desktop grid) */
+.product-card {
+  border-radius: 15px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.18); /* More pronounced shadow */
+}
+
+/* Mobile List View */
+.product-card {
+    display: flex;
+    padding: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); /* Lighter shadow for mobile hover */
+}
+
+.product-img-wrapper {
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-info {
+  flex-grow: 1;
+}
+
+
+/* ====================================
+   🏷️ CATEGORY ROW
+   ==================================== */
+
+
+
+/* ====================================
+   📦 MODAL
+   ==================================== */
+
+/* --- Required Base Styles --- */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6); /* Darker, slightly blurred background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Ensure it's on top */
+  animation: fadeIn 0.3s ease-out; /* Add animation */
+}
+
+.modal-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 90%;
+  transform: scale(1);
+  transition: transform 0.3s ease-out;
+}
+
+/* --- New Success-Specific Styles --- */
+
+
+
+.success-icon-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #d4edda; /* Light green background */
+  color: #155724; /* Dark green icon color (Bootstrap success colors) */
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  font-weight: bold;
+  box-shadow: 0 0 0 8px rgba(21, 87, 36, 0.1); /* Subtle glowing effect */
+}
+
+/* Ensure the checkmark is positioned correctly */
+.success-icon {
+    line-height: 1; /* Adjusts vertical alignment of the checkmark */
+}
+
+/* --- Animations for better UX --- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* ====================================
+   ⬇️ BOTTOM SHEET
+   ==================================== */
+
+.bottom-sheet-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 2000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.bottom-sheet {
+  background: #fff;
+  width: 100%;
+  max-height: 70vh;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  padding-top: 10px;
+  animation: slideUp 0.3s ease-out;
+  overflow-y: auto;
+  box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+}
+
+.sheet-handle {
+  width: 45px;
+  height: 5px;
+  background: #ccc;
+  border-radius: 20px;
+  margin: 0 auto 10px auto;
+}
+
+.bottom-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ====================================
+   📐 ANIMATIONS
+   ==================================== */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* ====================================
+   📱 MEDIA QUERIES (RESPONSIVENESS)
+   ==================================== */
+
+/* Desktop / Tablet Product Card Grid Style */
+@media (min-width: 768px) {
+  .product-card {
+    display: block;
+    padding: 0;
+  }
+
+  .product-img-wrapper {
+    width: 100%;
+    height: 180px;
+    margin-right: 0;
+  }
+
+  .product-img {
+    border-radius: 15px 15px 0 0; /* Match card border radius */
+  }
+
+  .product-info {
+    padding: 15px; /* Increase padding for desktop */
+  }
+}
+
+/* MOBILE NAVBAR FIXES (Screens < 768px) */
+@media (max-width: 768px) {
+  /* Reduce padding for compact look */
+  .navbar {
+    padding: 8px 12px !important;
+  }
+
+  /* Reduce logo size slightly for mobile */
+  .navbar-brand {
+    font-size: 1.5rem !important;
+  }
+
+  /* Right side spacing smaller */
+  .navbar .d-flex.align-items-center.gap-4 {
+    gap: 12px !important;
+  }
+
+  /* Navbar layout changes for mobile */
+  
+
+  /* Make search bar visible and full width on mobile */
+  .search-wrapper {
+    display: block !important;
+    width: 100%;
+    padding: 0 12px;
+    margin-top: 10px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .search-input {
+    padding: 8px 12px !important;
+    font-size: 0.9rem !important;
+  }
+
+  /* Style Login / Signup links for mobile */
+  .nav-link {
+    padding: 4px 0 !important;
+    font-size: 0.9rem !important;
+  }
+
+  /* Prevent text crowding */
+  .fw-semibold {
+    font-size: 0.9rem !important;
+  }
+
+  /* Modal on Mobile */
+  .modal-overlay {
+      padding: 10px;
+  }
+
+  .modal-box {
+      border-radius: 12px;
+      padding: 20px;
+  }
+}
+
+/* ====================================
+   📜 FOOTER
+   ==================================== */
+
+.footer {
+  background: #f8f9fa;
+  border-top: 1px solid #e5e7eb;
+  padding: 30px 0;
+}
+
+.footer-links {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #555; /* Slightly darker for better contrast */
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #3B82F6;
+  text-decoration: underline;
+}
+
+/* NEW STYLE FOR THE ICON BACKGROUND */
+.category-icon-bg {
+  /* White background */
+  background: #ffffff;
+  /* Soft, rounded corners */
+  border-radius: 12px; 
+  /* Padding to make it square/bulged */
+  padding: 15px; 
+  /* Gentle shadow for the "bulged" 3D effect */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+  /* Margin below the icon wrapper */
+  margin-bottom: 8px;
+  /* Ensure the wrapper does not collapse the icon */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* Transition for subtle hover effect */
+  transition: transform 0.3s ease; 
+}
+
+.category-item:hover .category-icon-bg {
+  transform: scale(1.05);
+}
+
+/* ============================
+   HERO SECTION - MOBILE FIX
+===============================*/
+@media (max-width: 768px) {
+
+  /* Reduce hero padding */
+  .hero-section {
+    padding: 30px 15px !important;
+  }
+
+  /* Ensure columns stack cleanly */
+  .hero-section .row {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  /* Add spacing between text and image */
+  .hero-section .col-md-6 {
+    margin-bottom: 20px;
+  }
+
+  /* Fix Shop Now button spacing */
+  .hero-btn {
+    margin-top: 15px !important;
+  }
+
+  /* RESPONSIVE IMAGE FIX */
+  .hero-img {
+    width: 100%;
+    max-width: 280px;      /* avoid huge image on mobile */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+/* FORCE NAVBAR TO REMAIN IN A SINGLE ROW ON MOBILE */
+@media (max-width: 768px) {
+  .navbar .container {
+    display: flex !important;
+    flex-direction: row !important; /* Forces horizontal layout */
+    justify-content: space-between !important; /* Pushes brand to left, toggle to right */
+    align-items: center !important;
+    width: 100% !important;
+    padding-left: 12px !important; /* Add some padding back if needed */
+    padding-right: 12px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-toggle {
+    margin-left: auto !important;
+  }
+
+}
+
+.mobile-menu-toggle {
+  margin-left: auto !important; 
+}
+
+/* SEARCH DROPDOWN */
+.search-dropdown {
+  position: absolute;
+  top: 48px;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  max-height: 350px;
+  overflow-y: auto;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  z-index: 999999 !important;
+}
+
+.search-suggestion-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  gap: 12px;
+  position:relative
+}
+
+.search-suggestion-item:hover {
+  background: #f3f8ff;
+}
+
+.suggestion-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.suggestion-title {
+  font-weight: 600;
+  margin: 0;
+}
+
+.suggestion-category {
+  font-size: 12px;
+  color: #777;
+  margin: 0;
+}
+
+/* Container for alignment and spacing */
+.pagination-wrapper {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Base button style */
+.page-btn {
+  background-color: #ffffff;
+  color: #333333;
+  border: 1px solid #dddddd;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-btn:not(.active):hover {
+  border-color: #007bff;
+  color: #007bff;
+  box-shadow: 0 2px 4px rgba(0, 123, 255, 0.1);
+}
+
+.page-btn.active {
+  background-color: #007bff;
+  color: #ffffff;
+  border-color: #007bff;
+  cursor: default;
+  font-weight: 700;
+  transform: scale(1.05);
+}
+
+.page-btn:disabled {
+  background-color: #f8f9fa;
+  color: #adb5bd;
+  border-color: #e9ecef;
+  cursor: not-allowed;
+  opacity: 0.6;
+  transform: none;
+  box-shadow: none;
+}
+
+.page-btn:first-child,
+.page-btn:last-child {
+  padding: 0;
+  width: 40px;
+}
+
+/* DESKTOP: Bigger category items */
+@media (min-width: 992px) {
+  .category-row-container {
+    max-width: 1200px !important;
+  }
+
+  .category-item {
+    padding: 25px 20px;
+    min-width: 140px;
+  }
+
+  .category-icon-bg {
+    padding: 25px;
+    border-radius: 18px;
+    transform: scale(1.15);
+  }
+
+  .category-text {
+    font-size: 1.1rem;
+    margin-top: 10px;
+  }
+
+  .category-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+  }
+}
+
+/* MOBILE: Make categories stay in a row and wrap cleanly */
+@media (max-width: 768px) {
+  .category-wrapper {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 18px !important;
+  }
+
+  .category-item {
+    min-width: 90px;
+    max-width: 100px;
+    text-align: center;
+  }
+}
+
+/* ---------- Mobile Drawer (Flipkart-like) ---------- */
+.mobile-menu-btn {
+  font-size: 20px;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+}
+
+/* backdrop (semi-opaque) */
+.mobile-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 99998;
+}
+
+/* drawer itself - robust overrides so it won't be clipped */
+.mobile-drawer {
+  position: fixed !important;
+  left: 0 !important;
+  top: 0 !important;
+  bottom: 0 !important;
+  width: 85vw !important;
+  max-width: 420px !important;
+  box-sizing: border-box !important;
+  background: #fff !important;
+  z-index: 99999 !important;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 0 30px rgba(0,0,0,0.18);
+  transform: translateX(0) !important;
+  padding: 0 !important;
+  overflow: hidden;
+  animation: slideInFromLeft 220ms ease-out forwards;
+}
+
+/* header */
+.mobile-drawer-header {
+  border-bottom: 1px solid #eee;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* body scroll */
+.mobile-drawer-body {
+  padding: 12px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* list link style */
+.mobile-drawer-link {
+  display: block;
+  padding: 12px;
+  text-decoration: none;
+  color: #222;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  transition: background 0.15s;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.mobile-drawer-link:hover {
+  background: #f3f8ff;
+}
+
+/* help links */
+.mobile-help-link {
+  color: #555;
+  text-decoration: none;
+}
+.mobile-help-link:hover { text-decoration: underline; }
+
+/* footer */
+.mobile-drawer-footer {
+  border-top: 1px solid #eee;
+  text-align: center;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #666;
+}
+
+/* avatar circle */
+.avatar { font-weight: 700; }
+
+/* animation */
+@keyframes slideInFromLeft {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@media (min-width: 420px) {
+  .mobile-drawer { max-width: 420px !important; }
+}
+
+@media (max-width: 767px) {
+  .mobile-drawer { top: 0; }
+}
+
+
+
+/* ===========================================
+   HOME SLIDER
+   =========================================== */
+
+.home-slider-container {
+  margin-top: 1rem;
+  padding: 0 15px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.slider-item-wrapper {
+  height: 180px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@media (min-width: 600px) {
+  .slider-item-wrapper {
+      height: 250px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .slider-item-wrapper {
+      height: 390px;
+  }
+  .slick-dots li button:before {
+      font-size: 10px;
+      color: #fff;
+  }
+}
+
+.slick-dots {
+  bottom: 10px;
+}
+
+.slick-dots li button:before {
+  color: white;
+  opacity: 0.5;
+}
+
+.slick-dots li.slick-active button:before {
+  color: white;
+  opacity: 1;
+}
+
+/* ===========================================
+   PAYMENT / SELECT RELATED FIXES (CHANGES)
+   ===========================================
+   (Only the select / dropdown / payment-area rules below were adjusted)
+*/
+
+/* Keep native select appearance (let browser render native dropdown) */
+/* -------------------------------------------------------
+   PAYMENT DROPDOWN — FINAL CLEAN VERSION (Option B)
+--------------------------------------------------------*/
+
+/* Wrapper (anchors the dropdown menu to correct position) */
+.payment-select-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1rem;
+  overflow: visible;
+  z-index: 10;
+}
+
+/* Visible select box */
+.payment-box {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ced4da;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.payment-box:hover {
+  border-color: #e9c80d;
+}
+
+/* Dropdown menu */
+.payment-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  z-index: 9999;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Dropdown option */
+.payment-item {
+  width: 100%;
+  padding: 14px 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-start;      /* ← PERFECT left alignment */
+  font-size: 0.95rem;
+  color: #333;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.payment-item:hover {
+  background: #eef4ff;
+  color: #007bff;
+}
+
+.payment-item:last-child {
+  border-bottom: none;
+}
+
+/* Arrow styling */
+.arrow {
+  font-size: 14px;
+  color: #6c757d;
+  transition: transform 0.2s;
+}
+
+/* --------------------------------------------
+   MOBILE RESPONSIVENESS
+---------------------------------------------*/
+@media (max-width: 768px) {
+  .payment-box {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+
+  .payment-menu {
+    width: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+  }
+
+  .payment-item {
+    padding: 12px 14px;
+    font-size: 0.9rem;
+  }
+}
